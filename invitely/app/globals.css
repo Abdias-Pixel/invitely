@@ -1,0 +1,52 @@
+:root {
+  --font-serif-luxe: "Cormorant Garamond", "Iowan Old Style", Georgia, serif;
+  --font-serif-romantic: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans-friendly: "Poppins", "Segoe UI", system-ui, sans-serif;
+  --font-sans-clean: "Inter", "Segoe UI", system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  font-family: var(--font-sans-clean);
+  -webkit-font-smoothing: antialiased;
+  color: #22282e;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+}
+
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid #33475b;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
